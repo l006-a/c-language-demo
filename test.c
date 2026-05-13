@@ -2,6 +2,7 @@
 
 int main()
 {
-    printf("Hello Git! 修改后的代码\n");
+    printf("Hello GitHub Sync\n");
+    printf("This is the new version\n");
     return 0;
 }
